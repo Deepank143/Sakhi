@@ -1,0 +1,52 @@
+{
+    "name": "Sakhi - Women's Health",
+    "short_name": "Sakhi",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFF1F5",
+    "theme_color": "#E91E63",
+    "description": "Sakhi is your companion for menstrual tracking, PCOS management, pregnancy care, and mental wellness. Built for Indian women.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "categories": [
+        "health",
+        "medical",
+        "lifestyle"
+    ],
+    "lang": "en",
+    "id": "/",
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "form_factor": "narrow"
+        }
+    ]
+}

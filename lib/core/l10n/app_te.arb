@@ -1,0 +1,52 @@
+{
+  "@@locale": "te",
+  "appName": "సఖి",
+  "welcome": "సఖికి స్వాగతం",
+  "welcomeSubtitle": "మీ వ్యక్తిగత మహిళా ఆరోగ్య సహచరి",
+  "selectLanguage": "మీ భాషను ఎంచుకోండి",
+  "continueBtn": "కొనసాగించు",
+  "next": "తదుపరి",
+  "back": "వెనుకకు",
+  "skip": "దాటవేయి",
+  "save": "సేవ్ చేయి",
+  "cancel": "రద్దు చేయి",
+  "done": "పూర్తయింది",
+  
+  "profileSetup": "ప్రొఫైల్ సెటప్",
+  "enterName": "మీ పేరు నమోదు చేయండి",
+  "enterEmail": "మీ ఇమెయిల్ నమోదు చేయండి",
+  "enterMobile": "మొబైల్ నంబర్ నమోదు చేయండి",
+  "enterAge": "వయస్సు",
+  "enterHeight": "ఎత్తు (సెం.మీ)",
+  "enterWeight": "బరువు (కిలో)",
+  
+  "cycleInfo": "నెలసరి సమాచారం",
+  "lastPeriodDate": "మీ చివరి నెలసరి ఎప్పుడు?",
+  "irregularCycle": "నాకు క్రమరహిత నెలసరి ఉంది (PCOS/PCOD)",
+  
+  "home": "హోమ్",
+  "cycle": "చక్రం",
+  "mood": "మూడ్",
+  "pregnancy": "గర్భం",
+  "profile": "ప్రొఫైల్",
+  
+  "today": "ఈరోజు",
+  "cycleDay": "మీ చక్రం రోజు {day}",
+  "nextPeriodIn": "తదుపరి నెలసరి {days} రోజులలో",
+  "fertileWindow": "ఫలదీకరణ విండో",
+  
+  "daysLate": "ఊహించిన దాని కంటే {days} రోజులు ఆలస్యం",
+  "irregularCycleAlert": "మీ చక్రం 45 రోజులకు పైగా ఉంది. వైద్యుడిని సంప్రదించండి.",
+  
+  "howAreYouFeeling": "ఈరోజు మీకు ఎలా అనిపిస్తోంది?",
+  "moodGreat": "చాలా బాగుంది",
+  "moodGood": "బాగుంది",
+  "moodOkay": "సరే",
+  "moodLow": "బాధగా",
+  "moodBad": "చెడ్డగా",
+  
+  "support": "సహాయం",
+  "helpline": "హెల్ప్‌లైన్ నంబర్లు",
+  "womenHelpline": "మహిళా హెల్ప్‌లైన్",
+  "emergency": "అత్యవసర"
+}

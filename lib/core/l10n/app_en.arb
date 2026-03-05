@@ -1,0 +1,155 @@
+{
+  "@@locale": "en",
+  "appName": "Sakhi",
+  "welcome": "Welcome to Sakhi",
+  "welcomeSubtitle": "Your personal women's health companion",
+  "selectLanguage": "Select Your Language",
+  "continueBtn": "Continue",
+  "next": "Next",
+  "back": "Back",
+  "skip": "Skip",
+  "save": "Save",
+  "cancel": "Cancel",
+  "done": "Done",
+  
+  "onboardingTitle1": "Track Your Cycle",
+  "onboardingDesc1": "Monitor your periods, predict fertility windows, and understand your body better",
+  "onboardingTitle2": "Mental Wellness",
+  "onboardingDesc2": "Log your mood, journal your thoughts, and access stress-relief resources",
+  "onboardingTitle3": "Pregnancy Support",
+  "onboardingDesc3": "Week-by-week guidance, health tips, and support throughout your journey",
+  
+  "profileSetup": "Profile Setup",
+  "enterName": "Enter your name",
+  "enterEmail": "Enter your email",
+  "enterMobile": "Enter mobile number",
+  "enterAge": "Age",
+  "enterHeight": "Height (cm)",
+  "enterWeight": "Weight (kg)",
+  
+  "cycleInfo": "Cycle Information",
+  "lastPeriodDate": "When was your last period?",
+  "averageCycleLength": "Average cycle length (days)",
+  "averagePeriodLength": "Average period length (days)",
+  "irregularCycle": "I have irregular cycles (PCOS/PCOD)",
+  "irregularCycleHint": "We'll track your cycle variance and alert you about delays",
+  
+  "dataConsent": "Data Privacy",
+  "dataConsentDesc": "Your health data is stored securely and never shared without your permission",
+  "iAgree": "I agree to the privacy policy",
+  
+  "selectGoals": "What would you like to track?",
+  "reproductiveHealth": "Reproductive Health",
+  "reproductiveDesc": "Period tracking, fertility, symptoms",
+  "mentalHealth": "Mental Wellness",
+  "mentalDesc": "Mood tracking, journaling, resources",
+  "pregnancySupport": "Pregnancy Support",
+  "pregnancyDesc": "Week-by-week guidance, tips",
+  
+  "notificationPrefs": "Notification Preferences",
+  "periodReminders": "Period reminders",
+  "fertilityAlerts": "Fertility window alerts",
+  "dailyMoodPrompt": "Daily mood check-in",
+  "pregnancyTips": "Pregnancy tips",
+  
+  "home": "Home",
+  "cycle": "Cycle",
+  "mood": "Mood",
+  "pregnancy": "Pregnancy",
+  "profile": "Profile",
+  
+  "today": "Today",
+  "cycleDay": "Day {day} of your cycle",
+  "@cycleDay": {
+    "placeholders": {
+      "day": {"type": "int"}
+    }
+  },
+  "nextPeriodIn": "Next period in {days} days",
+  "@nextPeriodIn": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "fertileWindow": "Fertile Window",
+  "ovulationDay": "Ovulation Day",
+  "periodExpected": "Period Expected",
+  "logPeriod": "Log Period",
+  "logSymptoms": "Log Symptoms",
+  "periodStarted": "Period Started",
+  "periodEnded": "Period Ended",
+  
+  "daysLate": "{days} days late from expected",
+  "@daysLate": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "irregularCycleAlert": "Your cycle is over 45 days. Consider consulting a doctor.",
+  "cycleRange": "Your cycles range from {min}-{max} days",
+  "@cycleRange": {
+    "placeholders": {
+      "min": {"type": "int"},
+      "max": {"type": "int"}
+    }
+  },
+  
+  "howAreYouFeeling": "How are you feeling today?",
+  "moodGreat": "Great",
+  "moodGood": "Good",
+  "moodOkay": "Okay",
+  "moodLow": "Low",
+  "moodBad": "Bad",
+  "addNote": "Add a note (optional)",
+  "moodHistory": "Mood History",
+  "weeklyOverview": "Weekly Overview",
+  
+  "journal": "Journal",
+  "newEntry": "New Entry",
+  "writeThoughts": "Write your thoughts...",
+  
+  "stressRelief": "Stress Relief",
+  "breathingExercise": "Breathing Exercise",
+  "meditation": "Meditation",
+  "selfHelp": "Self-Help Tips",
+  
+  "pregnancyWeek": "Week {week}",
+  "@pregnancyWeek": {
+    "placeholders": {
+      "week": {"type": "int"}
+    }
+  },
+  "dueDate": "Due Date",
+  "daysRemaining": "{days} days remaining",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {"type": "int"}
+    }
+  },
+  "babySize": "Your baby is the size of a {fruit}",
+  "@babySize": {
+    "placeholders": {
+      "fruit": {"type": "String"}
+    }
+  },
+  "thisWeek": "This Week",
+  "dailyTips": "Daily Tips",
+  "appointments": "Appointments",
+  "addAppointment": "Add Appointment",
+  
+  "editProfile": "Edit Profile",
+  "settings": "Settings",
+  "language": "Language",
+  "darkMode": "Dark Mode",
+  "notifications": "Notifications",
+  
+  "support": "Support & Help",
+  "helpline": "Helpline Numbers",
+  "womenHelpline": "Women's Helpline",
+  "mentalHealthHelpline": "Mental Health (iCall)",
+  "emergency": "Emergency",
+  "faq": "FAQs",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "logout": "Logout"
+}

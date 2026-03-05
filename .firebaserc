@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "sakhi-app-c1807",
+    "sakhi": "sakhi-app-c1807"
+  },
+  "targets": {},
+  "etags": {}
+}

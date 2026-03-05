@@ -1,0 +1,52 @@
+{
+  "@@locale": "ta",
+  "appName": "சகி",
+  "welcome": "சகிக்கு வரவேற்கிறோம்",
+  "welcomeSubtitle": "உங்கள் தனிப்பட்ட பெண்கள் சுகாதார துணை",
+  "selectLanguage": "உங்கள் மொழியைத் தேர்ந்தெடுக்கவும்",
+  "continueBtn": "தொடரவும்",
+  "next": "அடுத்து",
+  "back": "பின்",
+  "skip": "தவிர்",
+  "save": "சேமி",
+  "cancel": "ரத்து",
+  "done": "முடிந்தது",
+  
+  "profileSetup": "சுயவிவர அமைப்பு",
+  "enterName": "உங்கள் பெயரை உள்ளிடவும்",
+  "enterEmail": "உங்கள் மின்னஞ்சலை உள்ளிடவும்",
+  "enterMobile": "மொபைல் எண்ணை உள்ளிடவும்",
+  "enterAge": "வயது",
+  "enterHeight": "உயரம் (செமீ)",
+  "enterWeight": "எடை (கிலோ)",
+  
+  "cycleInfo": "மாதவிடாய் தகவல்",
+  "lastPeriodDate": "உங்கள் கடைசி மாதவிடாய் எப்போது?",
+  "irregularCycle": "எனக்கு ஒழுங்கற்ற மாதவிடாய் (PCOS/PCOD)",
+  
+  "home": "முகப்பு",
+  "cycle": "சுழற்சி",
+  "mood": "மனநிலை",
+  "pregnancy": "கர்ப்பம்",
+  "profile": "சுயவிவரம்",
+  
+  "today": "இன்று",
+  "cycleDay": "உங்கள் சுழற்சியின் நாள் {day}",
+  "nextPeriodIn": "அடுத்த மாதவிடாய் {days} நாட்களில்",
+  "fertileWindow": "கருவுறுதல் காலம்",
+  
+  "daysLate": "எதிர்பார்த்ததை விட {days} நாட்கள் தாமதம்",
+  "irregularCycleAlert": "உங்கள் சுழற்சி 45 நாட்களுக்கு மேல். மருத்துவரை அணுகவும்.",
+  
+  "howAreYouFeeling": "இன்று எப்படி உணர்கிறீர்கள்?",
+  "moodGreat": "மிகவும் நன்றாக",
+  "moodGood": "நன்று",
+  "moodOkay": "சரி",
+  "moodLow": "சோகம்",
+  "moodBad": "மோசம்",
+  
+  "support": "உதவி",
+  "helpline": "உதவி எண்கள்",
+  "womenHelpline": "பெண்கள் உதவி எண்",
+  "emergency": "அவசரம்"
+}

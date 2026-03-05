@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function to check if user accessing their own data
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    // User Profiles: Private, only owner can read/write
+    match /users/{userId} {
+      allow read, write: if isAuthenticated() && isOwner(userId);
+      
+      // Subcollections (moods, cycles) inherit these strict rules
+      match /{document=**} {
+        allow read, write: if isAuthenticated() && isOwner(userId);
+      }
+    }
+
+    // Community Posts: Public read, authenticated write
+    match /community_posts/{postId} {
+      // Anyone can read posts (public forum)
+      allow read: if true;
+      
+      // Only authenticated users can create posts
+      allow create: if isAuthenticated();
+      
+      // Only authenticated users can update posts (for likes, comment count)
+      allow update: if isAuthenticated();
+      
+      // Only post authors can delete their own posts
+      allow delete: if isAuthenticated() && 
+                     request.auth.uid == resource.data.authorId;
+      
+      // Comments subcollection
+      match /comments/{commentId} {
+        // Anyone can read comments
+        allow read: if true;
+        
+        // Only authenticated users can create comments
+        allow create: if isAuthenticated();
+        
+        // Only comment authors can delete their own comments
+        allow delete: if isAuthenticated() && 
+                       request.auth.uid == resource.data.authorId;
+      }
+    }
+  }
+}

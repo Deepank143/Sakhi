@@ -1,0 +1,52 @@
+{
+  "@@locale": "gu",
+  "appName": "સખી",
+  "welcome": "સખીમાં આપનું સ્વાગત છે",
+  "welcomeSubtitle": "તમારી વ્યક્તિગત મહિલા સ્વાસ્થ્ય સાથી",
+  "selectLanguage": "તમારી ભાષા પસંદ કરો",
+  "continueBtn": "ચાલુ રાખો",
+  "next": "આગળ",
+  "back": "પાછળ",
+  "skip": "છોડો",
+  "save": "સાચવો",
+  "cancel": "રદ કરો",
+  "done": "થઈ ગયું",
+  
+  "profileSetup": "પ્રોફાઇલ સેટઅપ",
+  "enterName": "તમારું નામ દાખલ કરો",
+  "enterEmail": "તમારું ઈમેઇલ દાખલ કરો",
+  "enterMobile": "મોબાઇલ નંબર દાખલ કરો",
+  "enterAge": "ઉંમર",
+  "enterHeight": "ઊંચાઈ (સેમી)",
+  "enterWeight": "વજન (કિલો)",
+  
+  "cycleInfo": "માસિક ધર્મની માહિતી",
+  "lastPeriodDate": "તમારો છેલ્લો પીરિયડ ક્યારે હતો?",
+  "irregularCycle": "મારા ચક્ર અનિયમિત છે (PCOS/PCOD)",
+  
+  "home": "હોમ",
+  "cycle": "ચક્ર",
+  "mood": "મૂડ",
+  "pregnancy": "ગર્ભાવસ્થા",
+  "profile": "પ્રોફાઇલ",
+  
+  "today": "આજે",
+  "cycleDay": "તમારા ચક્રનો દિવસ {day}",
+  "nextPeriodIn": "આગળનો પીરિયડ {days} દિવસમાં",
+  "fertileWindow": "ફર્ટાઇલ વિન્ડો",
+  
+  "daysLate": "અપેક્ષિત કરતાં {days} દિવસ મોડું",
+  "irregularCycleAlert": "તમારું ચક્ર 45 દિવસથી વધુ છે. ડૉક્ટરની સલાહ લો.",
+  
+  "howAreYouFeeling": "આજે તમને કેવું લાગે છે?",
+  "moodGreat": "ખૂબ સારું",
+  "moodGood": "સારું",
+  "moodOkay": "ઠીક",
+  "moodLow": "ઉદાસ",
+  "moodBad": "ખરાબ",
+  
+  "support": "મદદ",
+  "helpline": "હેલ્પલાઇન નંબર",
+  "womenHelpline": "મહિલા હેલ્પલાઇન",
+  "emergency": "ઇમરજન્સી"
+}

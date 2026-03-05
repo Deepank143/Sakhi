@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Base Lotus Color -->
+  <g fill="#E91E63" stroke="none">
+    <!-- Central Petal -->
+    <path d="M50 80 Q25 53 50 24 Q75 53 50 80" />
+    
+    <!-- Left Petal -->
+    <path d="M50 80 Q18.2 63 13.8 44.2 Q40 55 50 65" />
+    
+    <!-- Right Petal -->
+    <path d="M50 80 Q81.8 63 86.2 44.2 Q60 55 50 65" />
+    
+    <!-- Base -->
+    <path d="M30 85 Q50 92 70 85" />
+  </g>
+</svg>

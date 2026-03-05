@@ -1,0 +1,52 @@
+{
+  "@@locale": "mr",
+  "appName": "सखी",
+  "welcome": "सखी मध्ये आपले स्वागत आहे",
+  "welcomeSubtitle": "तुमची वैयक्तिक महिला आरोग्य साथीदार",
+  "selectLanguage": "तुमची भाषा निवडा",
+  "continueBtn": "सुरू ठेवा",
+  "next": "पुढे",
+  "back": "मागे",
+  "skip": "वगळा",
+  "save": "जतन करा",
+  "cancel": "रद्द करा",
+  "done": "पूर्ण",
+  
+  "profileSetup": "प्रोफाइल सेटअप",
+  "enterName": "तुमचे नाव प्रविष्ट करा",
+  "enterEmail": "तुमचा ईमेल प्रविष्ट करा",
+  "enterMobile": "मोबाइल नंबर प्रविष्ट करा",
+  "enterAge": "वय",
+  "enterHeight": "उंची (सेमी)",
+  "enterWeight": "वजन (किलो)",
+  
+  "cycleInfo": "मासिक पाळीची माहिती",
+  "lastPeriodDate": "तुमची शेवटची पाळी कधी आली?",
+  "irregularCycle": "माझी पाळी अनियमित आहे (PCOS/PCOD)",
+  
+  "home": "होम",
+  "cycle": "पाळी",
+  "mood": "मूड",
+  "pregnancy": "गर्भधारणा",
+  "profile": "प्रोफाइल",
+  
+  "today": "आज",
+  "cycleDay": "तुमच्या पाळीचा दिवस {day}",
+  "nextPeriodIn": "पुढील पाळी {days} दिवसांत",
+  "fertileWindow": "गर्भधारणा काळ",
+  
+  "daysLate": "अपेक्षित पेक्षा {days} दिवस उशीर",
+  "irregularCycleAlert": "तुमची पाळी 45 दिवसांपेक्षा जास्त आहे. डॉक्टरांचा सल्ला घ्या.",
+  
+  "howAreYouFeeling": "आज तुम्हाला कसे वाटत आहे?",
+  "moodGreat": "खूप छान",
+  "moodGood": "चांगले",
+  "moodOkay": "ठीक",
+  "moodLow": "उदास",
+  "moodBad": "वाईट",
+  
+  "support": "मदत",
+  "helpline": "हेल्पलाइन नंबर",
+  "womenHelpline": "महिला हेल्पलाइन",
+  "emergency": "आपत्कालीन"
+}
